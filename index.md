@@ -1,1 +1,1 @@
-![fat cat](./https://vetforcatsonly.com/why-it-isnt-good-to-be-the-fat-cat/)
+![fat cat](./[https://whatyourcatwants.com/wp-content/uploads/2020/09/Big_Fat_Red_Cat-Wikimedia-Commons-1500x800.jpg](https://whatyourcatwants.com/wp-content/uploads/2020/09/Big_Fat_Red_Cat-Wikimedia-Commons-1500x800.jpg))
