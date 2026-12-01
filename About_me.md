@@ -1,17 +1,14 @@
 # Geovanny Guevara
-* Team: Labs!
-* Year at UCSD: 5 (1st year Masters)
+* Year at UCSD: 4th year
 
 ## Favorites
-Favorite CSE29 topic: malloc and free  
-Favorite UCSD class: CSE125 or CSE169
+Favorite CSE29 topic: web design
 
-Favorite food: *pasta*  
-Favorite drink: **Orange juice**  
-Favorite emoji: 🥠  
-Favorite ascii string: :)  
-Favorite spot on campus: couch on the second floor of CSE  
-Favorite foods at/ around UCSD: 
-1. BLT 🍞🥓🥬🍅🍞 from Minerva's Cafe in Franklin Antonio Hall (FAH)
-1. Curry Up Now Chicken Tikka Masala
-1. Dirty Birds peperoni pizza with Tapex chocolate milk tea with boba 
+Favorite food: *pizza* 
+Favorite game: **Call of Duty**  
+Favorite emoji: 🙈  
+Favorite spot on campus: Top of Marshall building
+Favorite Cats
+1. Munchkin Cats
+1. Orange Cats
+1. Tuxedo Cats
