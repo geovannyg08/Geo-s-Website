@@ -1,1 +1,1 @@
-![fat cat](https://www.sfgate.com/originalpets/article/bruno-fat-cat-viral-animal-adoptions-wright-rescue-13164016.php)
+![fat cat](https://people.com/pets/patches-40-pound-rescue-cat-happy-after-adoption-facebook-page/)
